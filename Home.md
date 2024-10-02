@@ -28,4 +28,3 @@ Welcome to the TextClipper wiki!
 
 
 
-## Design Outlines
