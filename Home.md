@@ -20,10 +20,10 @@ Welcome to the TextClipper wiki!
   
 3. JavaScript Event Handling 
 	- Call "addEventListener" method on the "copyButton" element to listens for below "click" events
-	- "copyText" element to select text inputs
-	- "document" object to execute the "copy" command- which copies the selected text to the clipboard.
-	- On success, the "copyButton" element toggles its background color to green. Also, changes the text inside the button to say "Copied!" instead of "Copy"
-	- timeout function implementation waits for two seconds and then toggles the "success" class and changes the text back to "Copy"
+	    - "copyText" element to select text inputs
+	    - "document" object to execute the "copy" command- which copies the selected text to the clipboard.
+	    - On success, the "copyButton" element toggles its background color to green. Also, changes the text inside the button to say "Copied!" instead of "Copy"
+	    - timeout function implementation waits for two seconds and then toggles the "success" class and changes the text back to "Copy"
 
 
 
