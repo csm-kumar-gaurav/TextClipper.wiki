@@ -18,7 +18,7 @@ Welcome to the TextClipper wiki!
 	- style "input", "button", and "textarea" selectors for form elements like input fields and button.
 	- apply "success" class to changes the background color of the button when an action is successful.
   
-3. JavaScript Events 
+3. JavaScript Event Handling 
 	- Call "addEventListener" method on the "copyButton" element to listens for below "click" events
 	- "copyText" element to select text inputs
 	- "document" object to execute the "copy" command- which copies the selected text to the clipboard.
